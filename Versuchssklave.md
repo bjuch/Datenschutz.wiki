@@ -1,9 +1,8 @@
 Inhaltsverzeichnis 
 
-1. Item 1
-1.Datenschutzgesetze
-2. Item 2
-1.2 Europäisches Datenschutzrecht
+
+*1.Datenschutzgesetze
+*1.2 Europäisches Datenschutzrecht
 1.3 Deutsches Datenschutzrecht 
 
 2. Cookies
