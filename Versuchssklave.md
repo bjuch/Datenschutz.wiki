@@ -4,7 +4,7 @@
 
 [1. Datenschutz](#1.-Datenschutzgesetze)
 
-[1.1 Datenschutzgesetze] 
+[1.1 Datenschutzgesetze] (
 
 [1.2 Europäisches Datenschutzrecht]
 
@@ -47,7 +47,7 @@
  
  
 
- # 1. Datenschutzgesetze  
+#1. Datenschutzgesetze  
 
 ##1.1 Europäisches Datenschutzrecht 
 
@@ -62,9 +62,7 @@ Die ersten Datenschutzgesetze in Deutschland wurden Februar 1977 verabschiedet. 
 Ein Cookie ist eine Textdatei, die bei einem Websiteaufruf Benutzerdaten speichert. Diese werden zu Analysezwecken des Nutzerverhaltens im Internet gespeichert. Dadurch müssen z. B. Login-Daten nicht jedes mal bei wiederholtem Besuch einer Website nicht neu eingegeben werden. Vor einiger Zeit nutzte man Cookies hauptsächlich um die Besucher einer Website zu zählen. Heutzutage kann man durch Cookies beispielsweise Daten über den Benutzer und seine Surfgewohnheiten herausfinden und die im Browser angebotenen Inhalte auf ihn persönlich zuschneiden.  
 
 Lightbeam ist ein Firefox-AddOn, dass einem User anzeigt, welche Website Cookies zur Überwachung der User verwendet. Dabei fällt auf, dass Cookies von Drittanbietern sichtbar werden, dessen Website überhaupt nicht besucht wurde. Also ist es durch dieses Tool möglich herauszufinden, welche Webseiten 
-> bei der Beschattung der Surfer zusammenarbeiten. 
-Quelle: (http://www.onlinefacts.de/Was_sind_Cookies) 
-
+bei der Beschattung der Surfer zusammenarbeiten.
 
 <img alt="" src="http://i.imgur.com/wPbSbF9.png?1">
 
@@ -154,7 +152,7 @@ Den genauen Preis für die Daten bestimmt jede Kommune selbst. Meist fragen die 
 ####3.3 Datenhandel
 Firmen nutzen die Adressen, um zum Beispiel Werbung zu verschicken. Sie versuchen möglichst viele Informationen über die Verbraucher zu sammeln, um ihre Zielgruppe zu bestimmen und jene gezielt anzusprechen. „Direktmarketing“ lautet die fachmännische Bezeichnung. Je mehr Daten die Firmen über eine Person haben, desto gezielter können sie Werbung auf sie abstimmen. Laut einer Studie der Deutschen Post gaben Firmen im vergangenen Jahr 9,5 Milliarden Euro für volladressierte Werbesendungen aus.  Unseriöse Firmen erschleichen sich oft Daten – zum Beispiel durch die Unterschrift unter einem Gewinnspiel. Die Information, dass der Kunde sich zur Nutzung der Daten einverstanden erklärt, ist dabei oft im Kleingedruckten versteckt. Verbraucher sind daher gut beraten, bei jeder Art von Vertrag die allgemeinen Geschäftsbedingungen zu lesen. Steht dort etwas von der Weitergabe der Daten an Dritte, sollten sie lieber nicht unterschreiben.  
 
-xx.xx Lösungen der Aufgaben 
+#4.Lösungen der Aufgaben 
 
 Aufgabe 1: 
 
@@ -232,11 +230,13 @@ Wenn der Arbeitgeber den Arbeitnehmern erlaubt das Internet privat zu nutzen, wi
 
 Dennoch sind Arbeitgeber, die in einem Arbeitnehmer zu -geber Beziehung stehen, nicht dazu verpflichtet, Nutzungs- und Verbindungsdaten sowie Verkehrsdaten zu speichern. Wenn ein Arbeitgeber jedoch den Arbeitnehmer die freie Internetnutzung zu privaten Zwecken verbietet, muss der Arbeitgeber nicht das Fernmeldegeheimnis nach den Telekommunikationsgesetz beachten. 
 
- 4.Quellen
- (http://www.bfdi.bund.de/SharedDocs/Publikationen/DatenschutzKompaktBlaetter/DSGVO.pdf?__blob=publicationFile&v=1 ) (gelesen am 25.10.2015)  (https://www.bgbl.de/banzxaver/bgbl/start.xav?startbk=Bundesanzeiger_BGBl&jumpTo=bgbl177s0201.pdf) (gelesen am 25.10.2015)  (http://www.bgbl.de/xaver/bgbl/start.xav?startbk=Bundesanzeiger_BGBl&jumpTo=bgbl103s0066.pdf#__bgbl__%2F%2F*[%40attr_id%3D%27bgbl103s0066.pdf%27]__1445771863762 )(gelesen am 25.10.2015) 
- (http://www.onlinefacts.de/Was_sind_Cookies) (gelesen am 25.10.2015) 
- (http://rechtsanwalt-schwenke.de/google-macht-cookie-hinweise-zur-pflicht-handlungsempfehlung-fuer-website-und-appanbieter) (gelesen am 25.10.2015) 
-(http://www.datenschutzkanzlei.de/2015/09/21/cookie-hinweispflicht-von-google ) gelesen am 15.11.2015
-(http://www.bfdi.bund.de/SharedDocs/Publikationen/Faltblaetter/DatenschutzBeiDerPolizei.pdf;jsessionid=F2CD1372D67505E9E575BA04B071CFDD.1_cid329?__blob=publicationFile&v=3) (gelesen am 14.11.2015)
-(http://www.hamburg.de/contentblob/117786/data/merkblatt-sozialdatenschutz.pdf )
-(http://www.datenschutz-berlin.de/content/themen-a-z/gesundheit https://www.bfdi.bund.de/bfdi_wiki/index.php/E-Mail_und_Internet_am_Arbeitsplatz )
+#5.Quellen
+ http://www.bfdi.bund.de/SharedDocs/Publikationen/DatenschutzKompaktBlaetter/DSGVO.pdf?__blob=publicationFile&v=1 (gelesen am 25.10.2015) 
+ https://www.bgbl.de/banzxaver/bgbl/start.xav?startbk=Bundesanzeiger_BGBl&jumpTo=bgbl177s0201.pdf (gelesen am 25.10.2015)  
+ http://www.bgbl.de/xaver/bgbl/start.xav?startbk=Bundesanzeiger_BGBl&jumpTo=bgbl103s0066.pdf#__bgbl__%2F%2F*[%40attr_id%3D%27bgbl103s0066.pdf%27]__1445771863762 (gelesen am 25.10.2015) 
+ http://www.onlinefacts.de/Was_sind_Cookies (gelesen am 25.10.2015) 
+ http://rechtsanwalt-schwenke.de/google-macht-cookie-hinweise-zur-pflicht-handlungsempfehlung-fuer-website-und-appanbieter (gelesen am 25.10.2015) 
+http://www.datenschutzkanzlei.de/2015/09/21/cookie-hinweispflicht-von-google/ gelesen am 15.11.2015)
+http://www.bfdi.bund.de/SharedDocs/Publikationen/Faltblaetter/DatenschutzBeiDerPolizei.pdf;jsessionid=F2CD1372D67505E9E575BA04B071CFDD.1_cid329?__blob=publicationFile&v=3 (gelesen am 14.11.2015)
+http://www.hamburg.de/contentblob/117786/data/merkblatt-sozialdatenschutz.pdf (gelesen am 14.11.2015
+http://www.datenschutz-berlin.de/content/themen-a-z/gesundheit (gelesen am 14.11.2015)https://www.bfdi.bund.de/bfdi_wiki/index.php/E-Mail_und_Internet_am_Arbeitsplatz (gelesen am 14.11.2015)
