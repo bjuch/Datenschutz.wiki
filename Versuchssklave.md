@@ -4,7 +4,7 @@
 
 1. [Datenschutz] (https://github.com/bjuch/Datenschutz/wiki/Versuchssklave#1.-Datenschutzgesetze)
 
-1.1 [Datenschutzgesetze]
+1.1 [Datenschutzgesetze] 
 
 1.2 [Europäisches Datenschutzrecht]
 1.3 [Deutsches Datenschutzrecht]
@@ -41,7 +41,7 @@ Lösung Aufgabe 3
 
 Datenschutz 
 
-# 1. Datenschutzgesetze 
+ <h1 id="Datenschutzgesetze"> 1. Datenschutzgesetze </h1> 
 
 ##1.1 Europäisches Datenschutzrecht 
 
