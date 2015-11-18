@@ -2,46 +2,52 @@
 
 ##Inhaltsverzeichnis 
 
-1. [Datenschutz](https://github.com/bjuch/Datenschutz/wiki/Versuchssklave#1-Datenschutzgesetze)
+[1. Datenschutz](#1.-Datenschutzgesetze)
 
-1.1 [Datenschutzgesetze] 
+[1.1 Datenschutzgesetze] 
 
-1.2 [Europäisches Datenschutzrecht]
-1.3 [Deutsches Datenschutzrecht]
+[1.2 Europäisches Datenschutzrecht]
 
-2. Cookies
+[1.3 Deutsches Datenschutzrecht]
 
-2.1 Was sind "Cookies"
+[2. Cookies]
 
-2.2 Google Analytics 
+[2.1 Was sind "Cookies"]
 
-2.2.1 Aufgabe 1 
+[2.2 Google Analytics] 
 
-2.3 Supercookies
+[2.2.1 Aufgabe 1 ]
 
-2.4 Cookie-Hinweise 
+[2.3 Supercookies]
+
+[2.4 Cookie-Hinweise] 
    
- 3. Datenschutz und Datenverkauf  
+ [3. Datenschutz und Datenverkauf]  
 
-3.1 Datenschutz in bestimmten Bereichen
+[3.1 Datenschutz in bestimmten Bereichen]
 
-3.1.1 Aufgabe 2
+[3.1.1 Aufgabe 2]
 
-3.2 Datenverkauf
-3.3 Datenhandel 
+[3.2 Datenverkauf]
 
-3.3.1 Aufgabe 
-    4. Lösungen zu den Aufgaben 
-Lösung Aufgabe 1
-Lösung Aufgabe 2
-Lösung Aufgabe 3
-    5. Quellen
+[3.3 Datenhandel] 
+
+[3.3.1 Aufgabe] 
+    
+[4. Lösungen zu den Aufgaben] 
+
+[4.1 Lösung Aufgabe 1]
+
+[4.2 Lösung Aufgabe 2]
+
+[4.3 Lösung Aufgabe 3]
+    
+[5. Quellen]
 
  
+ 
 
-Datenschutz 
-
- <h1 id="Datenschutzgesetze"> 1. Datenschutzgesetze </h1> 
+ # 1. Datenschutzgesetze  
 
 ##1.1 Europäisches Datenschutzrecht 
 
