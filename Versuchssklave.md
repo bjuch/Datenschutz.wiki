@@ -2,7 +2,7 @@
 
 ##Inhaltsverzeichnis 
 
-1. [Datenschutz] (https://github.com/bjuch/Datenschutz/wiki/Versuchssklave#1.-Datenschutzgesetze)
+1. [Datenschutz](https://github.com/bjuch/Datenschutz/wiki/Versuchssklave#1-Datenschutzgesetze)
 
 1.1 [Datenschutzgesetze] 
 
