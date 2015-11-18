@@ -1,44 +1,37 @@
 Inhaltsverzeichnis 
 
-    1. Datenschutzgesetze . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  2 
+1.Datenschutzgesetze
 
-1.2 Europäisches Datenschutzrecht. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 2 
+1.2 Europäisches Datenschutzrecht
+1.3 Deutsches Datenschutzrecht 
 
-1.3 Deutsches Datenschutzrecht . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 2 
+2. Cookies
 
-    2. Cookies  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .2 
+2.1 Was sind "Cookies"
 
-2.1 Was sind "Cookies". . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 2 
+2.2 Google Analytics 
 
-2.2 Google Analytics . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 2 
+2.2.1 Aufgabe 1 
 
-Aufgabe 1 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .3 
+2.3 Supercookies
 
-2.3 Supercookies. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3 
+2.4 Cookie-Hinweise 
+   
+ 3. Datenschutz und Datenverkauf  
 
-2.4 Cookie-Hinweise . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3 
+3.1 Datenschutz in bestimmten Bereichen
 
-    3. Datenschutz und Datenverkauf . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 4 
+3.1.1 Aufgabe 2
 
-3.1 Datenschutz in bestimmten Bereichen. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 4 
+3.2 Datenverkauf
+3.3 Datenhandel 
 
-Aufgabe 2 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .4 
-
-3.2 Datenverkauf. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 4 
-
-3.3 Datenhandel . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 5 
-
-Aufgabe 3 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .   
-
-    4. Lösungen zu den Aufgaben . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
-
-Lösung Aufgabe 1. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
-
-Lösung Aufgabe 2. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
-
-Lösung Aufgabe 3. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
-
-    5. Quellen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  
+3.3.1 Aufgabe 
+    4. Lösungen zu den Aufgaben 
+Lösung Aufgabe 1
+Lösung Aufgabe 2
+Lösung Aufgabe 3
+    5. Quellen
 
  
 
