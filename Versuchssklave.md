@@ -60,23 +60,24 @@ Lightbeam ist ein Firefox-AddOn, dass einem User anzeigt, welche Website Cookies
 Quelle: (http://www.onlinefacts.de/Was_sind_Cookies) 
 
 
-Google_Graph.PNG
+<img alt="" src="http://i.imgur.com/wPbSbF9.png?1">
+
 
  Der runde Kreis symbolisiert die Webseite, die wir besucht haben. Das dreieckige Symbol hingegen, welche Webseite oder Server "irgendwie" mit unserer Webseite verbunden ist. Ist eine Verbindung (die mit einer Linie gekennzeichnet ist) lila, werden zwischen den Webseiten/Servern Cookies ausgetauscht. Ist diese hingegen weiß, sind die Webseiten/Server miteinander verbunden, haben aber zum aktuellen Zeitpunkt (noch) keine Daten ausgetauscht.
 
- Google_Liste.PNG
+ ![](http://i.imgur.com/URGVpMj.png)
  Eine andere Möglichkeit die Zusammenhänge der Webseiten/Server anzeigen zu lassen. Statt einem Graphen finden wir hier eine Liste vor. "Visited" zeigt die besuchte/n Seite/n, "Third Party" die Drittanbieter bzw. die verbunden Webseiten. Zudem werden hier weitere Informationen wie z.B. an welchem Tag wir die Webseite besucht haben.
 
- Google_Infos.PNG
+ ![](http://i.imgur.com/yG5uGWf.jpg)
  Es gibt die Möglichkeit, sich weitere Infos anzeigen zu lassen. Wenn das Lightbeam-AddOn aufgerufen wird, gibt es oben rechts ein "Weltkugelsymbol". Damit werden weitere Infos aufgerufen. Darin sind zusätzliche Informationen zu finden. Wir können eine Webseite oder einen Server blockieren, womit uns der Zugang verwehrt wird. Im Gegenzug dazu ist es diesem Server nicht möglich auf unseren Computer zuzugreifen. Ebenso wird der Standort der besuchten Webseite angezeigt, sowie aufgelistete Verbindungen.
 
- Youtube_Graph.PNG
+ ![](http://i.imgur.com/qJZZ3mG.png?1)
  Dieser Graph hingegen zeigt uns die Verbindungen der Seite "Youtube.com" an. Hier sehen wir, dass diese Webseite mit "Google.com" automatisch verbunden ist und Daten austauscht. Zudem werden noch zwei weitere Server angezeigt, die aber auf dieser Folie keine wichtige Rolle einnehmen.
 
- Blockiertes_ytimg_graph.JPG
- Dieser Graph enstand ein bisschen komplizierter. Man öffnete zuerst die Seite "Google.de" und gab bei den Suchanfragen "Youtube.com" ein. Daraufhin wurde die Seite "Yotube.com" aufgerufen. Somit wurden über "Google.de" Daten zu "Youtube.com" übertragen. Da, wie man aus den vorherigen Folien entnehmen kann, die Webseite "Youtube.com" automatisch Daten an "Google.com" sendet, entsteht somit das dreieckige Symbol mit dem "G" darin, was für die Webseite "Google.com" steht. Ist ein Server oder eine Webseite blockiert, so wird das Symbol pink ausgefüllt. Bei dem oberen Beispiel ist es der Server "ytimg" den wir blockiert haben.
+![](http://i.imgur.com/yG5uGWf.jpg)
+ Dieser Graph entstand ein bisschen komplizierter. Man öffnete zuerst die Seite "Google.de" und gab bei den Suchanfragen "Youtube.com" ein. Daraufhin wurde die Seite "Yotube.com" aufgerufen. Somit wurden über "Google.de" Daten zu "Youtube.com" übertragen. Da, wie man aus den vorherigen Folien entnehmen kann, die Webseite "Youtube.com" automatisch Daten an "Google.com" sendet, entsteht somit das dreieckige Symbol mit dem "G" darin, was für die Webseite "Google.com" steht. Ist ein Server oder eine Webseite blockiert, so wird das Symbol pink ausgefüllt. Bei dem oberen Beispiel ist es der Server "ytimg" den wir blockiert haben.
 
- Blockiertes_ytimg.PNG
+![](http://i.imgur.com/BlS9QMV.png)
  Zur besseren Veranschaulichung wird hier die aufgelistete Variante gezeigt.
 
 
