@@ -231,12 +231,23 @@ Wenn der Arbeitgeber den Arbeitnehmern erlaubt das Internet privat zu nutzen, wi
 Dennoch sind Arbeitgeber, die in einem Arbeitnehmer zu -geber Beziehung stehen, nicht dazu verpflichtet, Nutzungs- und Verbindungsdaten sowie Verkehrsdaten zu speichern. Wenn ein Arbeitgeber jedoch den Arbeitnehmer die freie Internetnutzung zu privaten Zwecken verbietet, muss der Arbeitgeber nicht das Fernmeldegeheimnis nach den Telekommunikationsgesetz beachten. 
 
 #5.Quellen
- http://www.bfdi.bund.de/SharedDocs/Publikationen/DatenschutzKompaktBlaetter/DSGVO.pdf?__blob=publicationFile&v=1 (gelesen am 25.10.2015) 
- https://www.bgbl.de/banzxaver/bgbl/start.xav?startbk=Bundesanzeiger_BGBl&jumpTo=bgbl177s0201.pdf (gelesen am 25.10.2015)  
- http://www.bgbl.de/xaver/bgbl/start.xav?startbk=Bundesanzeiger_BGBl&jumpTo=bgbl103s0066.pdf#__bgbl__%2F%2F*[%40attr_id%3D%27bgbl103s0066.pdf%27]__1445771863762 (gelesen am 25.10.2015) 
- http://www.onlinefacts.de/Was_sind_Cookies (gelesen am 25.10.2015) 
- http://rechtsanwalt-schwenke.de/google-macht-cookie-hinweise-zur-pflicht-handlungsempfehlung-fuer-website-und-appanbieter (gelesen am 25.10.2015) 
-http://www.datenschutzkanzlei.de/2015/09/21/cookie-hinweispflicht-von-google/ gelesen am 15.11.2015)
-http://www.bfdi.bund.de/SharedDocs/Publikationen/Faltblaetter/DatenschutzBeiDerPolizei.pdf;jsessionid=F2CD1372D67505E9E575BA04B071CFDD.1_cid329?__blob=publicationFile&v=3 (gelesen am 14.11.2015)
-http://www.hamburg.de/contentblob/117786/data/merkblatt-sozialdatenschutz.pdf (gelesen am 14.11.2015
-http://www.datenschutz-berlin.de/content/themen-a-z/gesundheit (gelesen am 14.11.2015)https://www.bfdi.bund.de/bfdi_wiki/index.php/E-Mail_und_Internet_am_Arbeitsplatz (gelesen am 14.11.2015)
+
+ (1) http://www.bfdi.bund.de/SharedDocs/Publikationen/DatenschutzKompaktBlaetter/DSGVO.pdf?__blob=publicationFile&v=1) (gelesen am 25.10.2015) 
+
+(2)  https://www.bgbl.de/banzxaver/bgbl/start.xav?startbk=Bundesanzeiger_BGBl&jumpTo=bgbl177s0201.pdf (gelesen am 25.10.2015)  
+
+(3) http://www.bgbl.de/xaver/bgbl/start.xav?startbk=Bundesanzeiger_BGBl&jumpTo=bgbl103s0066.pdf#__bgbl__%2F%2F*[%40attr_id%3D%27bgbl103s0066.pdf%27]__1445771863762 (gelesen am 25.10.2015) 
+
+(4) http://www.onlinefacts.de/Was_sind_Cookies (gelesen am 25.10.2015) 
+
+(5) http://rechtsanwalt-schwenke.de/google-macht-cookie-hinweise-zur-pflicht-handlungsempfehlung-fuer-website-und-appanbieter (gelesen am 25.10.2015) 
+
+(6) http://www.datenschutzkanzlei.de/2015/09/21/cookie-hinweispflicht-von-google/ gelesen am 15.11.2015) 
+
+(7)http://www.bfdi.bund.de/SharedDocs/Publikationen/Faltblaetter/DatenschutzBeiDerPolizei.pdf;jsessionid=F2CD1372D67505E9E575BA04B071CFDD.1_cid329?__blob=publicationFile&v=3 (gelesen am 14.11.2015)
+
+(8) http://www.hamburg.de/contentblob/117786/data/merkblatt-sozialdatenschutz.pdf (gelesen am 14.11.2015)
+
+(9) http://www.datenschutz-berlin.de/content/themen-a-z/gesundheit (gelesen am 14.11.2015)
+
+(10) https://www.bfdi.bund.de/bfdi_wiki/index.php/E-Mail_und_Internet_am_Arbeitsplatz (gelesen am 14.11.2015)
