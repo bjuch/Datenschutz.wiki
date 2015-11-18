@@ -1,7 +1,7 @@
 #Inhaltsverzeichnis 
 
 
-1.[Datenschutzgesetze](#1._Datenschutzgesetze)
+1.[Datenschutzgesetze](https://github.com/bjuch/Datenschutz/wiki/Versuchssklave#1._Datenschutzgesetze)
 1.2 Europäisches Datenschutzrecht
 1.3 Deutsches Datenschutzrecht 
 
