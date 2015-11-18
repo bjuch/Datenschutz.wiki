@@ -37,7 +37,7 @@ Lösung Aufgabe 3
 
 Datenschutz 
 
-# <h1> 1. Datenschutzgesetze </h1> 
+# 1. Datenschutzgesetze 
 
 ##1.1 Europäisches Datenschutzrecht 
 
@@ -116,7 +116,8 @@ Den genauen Preis für die Daten bestimmt jede Kommune selbst. Meist fragen die 
 
  
 
-####3.3 Datenhandel Firmen nutzen die Adressen, um zum Beispiel Werbung zu verschicken. Sie versuchen möglichst viele Informationen über die Verbraucher zu sammeln, um ihre Zielgruppe zu bestimmen und jene gezielt anzusprechen. „Direktmarketing“ lautet die fachmännische Bezeichnung. Je mehr Daten die Firmen über eine Person haben, desto gezielter können sie Werbung auf sie abstimmen. Laut einer Studie der Deutschen Post gaben Firmen im vergangenen Jahr 9,5 Milliarden Euro für volladressierte Werbesendungen aus.  Unseriöse Firmen erschleichen sich oft Daten – zum Beispiel durch die Unterschrift unter einem Gewinnspiel. Die Information, dass der Kunde sich zur Nutzung der Daten einverstanden erklärt, ist dabei oft im Kleingedruckten versteckt. Verbraucher sind daher gut beraten, bei jeder Art von Vertrag die allgemeinen Geschäftsbedingungen zu lesen. Steht dort etwas von der Weitergabe der Daten an Dritte, sollten sie lieber nicht unterschreiben.  
+####3.3 Datenhandel
+Firmen nutzen die Adressen, um zum Beispiel Werbung zu verschicken. Sie versuchen möglichst viele Informationen über die Verbraucher zu sammeln, um ihre Zielgruppe zu bestimmen und jene gezielt anzusprechen. „Direktmarketing“ lautet die fachmännische Bezeichnung. Je mehr Daten die Firmen über eine Person haben, desto gezielter können sie Werbung auf sie abstimmen. Laut einer Studie der Deutschen Post gaben Firmen im vergangenen Jahr 9,5 Milliarden Euro für volladressierte Werbesendungen aus.  Unseriöse Firmen erschleichen sich oft Daten – zum Beispiel durch die Unterschrift unter einem Gewinnspiel. Die Information, dass der Kunde sich zur Nutzung der Daten einverstanden erklärt, ist dabei oft im Kleingedruckten versteckt. Verbraucher sind daher gut beraten, bei jeder Art von Vertrag die allgemeinen Geschäftsbedingungen zu lesen. Steht dort etwas von der Weitergabe der Daten an Dritte, sollten sie lieber nicht unterschreiben.  
 
 xx.xx Lösungen der Aufgaben 
 
