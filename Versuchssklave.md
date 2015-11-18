@@ -60,8 +60,8 @@ Die ersten Datenschutzgesetze in Deutschland wurden Februar 1977 verabschiedet. 
 
 Ein Cookie ist eine Textdatei, die bei einem Websiteaufruf Benutzerdaten speichert. Diese werden zu Analysezwecken des Nutzerverhaltens im Internet gespeichert. Dadurch müssen z. B. Login-Daten nicht jedes mal bei wiederholtem Besuch einer Website nicht neu eingegeben werden. Vor einiger Zeit nutzte man Cookies hauptsächlich um die Besucher einer Website zu zählen. Heutzutage kann man durch Cookies beispielsweise Daten über den Benutzer und seine Surfgewohnheiten herausfinden und die im Browser angebotenen Inhalte auf ihn persönlich zuschneiden.  
 
-Lightbeam ist ein Firefox-AddOn, dass einem User anzeigt, welche Website Cookies zur Überwachung der User verwendet. Dabei fällt auf, dass Cookies von Drittanbietern sichtbar werden, dessen Website überhaupt nicht besucht wurde. Also ist es durch dieses Tool möglich herauszufinden, welche Webseiten 
-bei der Beschattung der Surfer zusammenarbeiten.
+Lightbeam ist ein Firefox-AddOn, dass einem User anzeigt, welche Website Cookies zur Überwachung der User verwendet. Dabei fällt auf, dass Cookies von Drittanbietern sichtbar werden, dessen Website überhaupt nicht besucht wurde. "Also ist es durch dieses Tool möglich herauszufinden, welche Webseiten 
+bei der Beschattung der Surfer zusammenarbeiten."
 
 <img alt="" src="http://i.imgur.com/wPbSbF9.png?1">
 
