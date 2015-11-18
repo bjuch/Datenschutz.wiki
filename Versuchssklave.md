@@ -2,7 +2,7 @@
 
 ##Inhaltsverzeichnis <a name="hoch"></a>
 
-[1. Datenschutz](#Datenschutz)
+[1. Datenschutzgesetze](#1)
 
 [1.1 Datenschutzgesetze] (
 
@@ -47,7 +47,7 @@
  
  
 
-#1. Datenschutzgesetze <a name="definition"></a> [↑](#hoch)
+#1. Datenschutzgesetze <a name="1."></a> [↑](#hoch)
  
 ##1.1 Europäisches Datenschutzrecht 
 
