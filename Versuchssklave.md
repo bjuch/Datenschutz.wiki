@@ -1,8 +1,8 @@
 #Datenschutz
 
-##Inhaltsverzeichnis 
+##Inhaltsverzeichnis <a name="hoch"></a>
 
-[1. Datenschutz](#1.-Datenschutzgesetze)
+[1. Datenschutz](#Datenschutz)
 
 [1.1 Datenschutzgesetze] (
 
@@ -47,7 +47,8 @@
  
  
 
-#1. Datenschutzgesetze  
+#1. Datenschutzgesetze <a name="definition"></a> [↑](#hoch)
+ 
 ##1.1 Europäisches Datenschutzrecht 
 
 Im Januar 2012 wurde der erste Entwurf der Europäischen Datenschutz-Grundverordnung bei den Behörden eingereicht. Seitdem wird aufgrund der immer wechselnden Verhältnisse über diese Verordnung verhandelt. 2018 Soll die neue, fertige Europäische Datenschutzverordnung in Kraft treten.  Das aktuell geltende Datenschutzrecht stammt aus dem Jahre 1995, wo das Internet noch nicht so stark vertreten und das Sammeln der Daten noch nicht so umfangreich erfolgte. Da heutzutage weltweit Unternehmen sich an den Daten zu schaffen machen und das Europäische Datenschutzrecht umgehen, beschloss man dies zeitgemäß anzupassen.  
