@@ -1,7 +1,7 @@
-Inhaltsverzeichnis 
+#Inhaltsverzeichnis 
 
 
-1.Datenschutzgesetze
+[Datenschutz](#1.Datenschutzgesetze)
 1.2 Europäisches Datenschutzrecht
 1.3 Deutsches Datenschutzrecht 
 
